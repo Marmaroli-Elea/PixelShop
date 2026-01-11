@@ -1,0 +1,156 @@
+/*Général*/
+body{
+        font-family: Orbitron,sans-serif;
+        background-color: #000000;
+        max-width: 1400px;
+        margin: 0 auto;        /* centre le contenu */
+        padding: 0 40px;       /* marge gauche / droite */
+}
+    
+h1{
+    color: #6B2FBD;
+    background-image: linear-gradient(45deg, #6B2FBD , #AA4ECC 33%, #DE5F43 67%, #D9A866 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.branding span{
+    background-image: linear-gradient(45deg, #6B2FBD , #AA4ECC 33%, #DE5F43 67%, #D9A866 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    font-size: 40px;
+}
+a{
+    text-decoration: none;
+    color:#DE5F43;
+    font-weight: 500;
+}
+p{
+    color: #ffffff;
+}
+h2{
+    color: #AA4ECC;
+}
+label{
+    color: #ffffff;
+}
+input{
+    background-color: transparent;
+    border: 3px solid #DE5F43;
+    padding: 8px 12px;
+    border-radius: 50px;
+    outline: none;
+    color: #ffffff;
+}
+button{
+    padding: 10px 20px; 
+    background: linear-gradient(45deg, #DE5F43 , #C9763E 50%, #FFAE52 100%, #D9A766 150%, #DE5F43 200%);
+    color: #ffffff;
+    transition: background-position 0.6s ease, transform 0.12s ease;
+    font-weight: 300;
+    border-radius: 40px;
+    border: 0px;
+}
+button:hover{
+    background: linear-gradient(225deg, #DE5F43 , #C9763E 50%, #FFAE52 100%, #D9A766 150%, #DE5F43 200%);
+    font-weight: 700;
+}
+
+/*header*/
+.prevention{
+    text-align: center;
+}
+.btn-header{
+    display: inline-block;
+    padding: 10px 20px; 
+    background: linear-gradient(45deg, #DE5F43 , #C9763E 50%, #FFAE52 100%, #D9A766 150%, #DE5F43 200%);
+    color: #ffffff;
+    transition: background-position 0.6s ease, transform 0.12s ease;
+    font-weight: 300;
+    border-radius: 40px;
+}
+.btn-header:hover{
+    background: linear-gradient(225deg, #DE5F43 , #C9763E 50%, #FFAE52 100%, #D9A766 150%, #DE5F43 200%);
+    font-weight: 700;
+}
+
+.header-inner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-inner span{
+    margin: 20px;
+}
+.branding{
+    margin: 20px;
+    display: flex;
+    align-items: center;
+}
+.header-nav{
+    margin: 30px,50px,30px,50px;
+}
+.header-nav a {
+    margin: 20px;
+}
+
+/*Hero*/
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-left{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+.newsletter-form{
+    margin: 20px;
+}
+.hero-right{
+    padding: 20px;
+}
+.gamepad{
+    transform: rotate(25deg);
+    width: 500px;
+}
+.features{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.feature-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/*footer*/
+
+.footer-top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.footer-top span{
+    background-image: linear-gradient(45deg, #6B2FBD , #AA4ECC 33%, #DE5F43 67%, #D9A866 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+.footer-brand{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

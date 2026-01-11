@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <title>Pixel Shop</title>
+</head>
+
+<body>
+    <!--Entête-->
+    <header>
+        <p class="prevention">Ce site est un site fictif à but pédagogique</p>
+        <div class="header-inner">
+            <a href="/" class="branding">
+                <img src="assets\icons\pixelshop_logo.svg" alt="Logo de Pixel Shop" width="100px">
+                <span>Pixel Shop</span>
+            </a>
+            <nav class="header-nav">
+                <a href="/">La Boutique</a>
+                <a href="#newsletter" class="btn-header">S'abonner</a>
+            </nav>
+        </div>
+    </header>
+    <!--Section Principale-->
+    <main>
+        <!--Hero-->
+        <section class="hero" id="newsletter">
+            <div class="hero-left">
+                <h1>Des jeux vidéos à petits prix !</h1>
+                <p>Gagne 1 jeu gratuit tous les mois</p>
+                <form action="#" method="post" class="newsletter-form">
+                    <label for="email" class="visually-hidden">Adresse email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                    <button type="submit">S'abonner</button>
+                </form>
+            </div>
+            <div class="hero-right">
+                <img class="gamepad" src="assets\icons\game.svg" alt="manette de jeux vidéos">
+            </div>
+
+        </section>
+        <!--Arguments-->
+        <section class="features">
+            <article class="feature-card">
+                <img src="assets\icons\money.svg" alt="Icône représentant de l'argent" class="icon">
+                <h2>Prix Bas</h2>
+                <p>Trouver vos jeux vidéos préférés jusqu'à 75% moins cher.</p>
+            </article>
+            <article class="feature-card">
+                <img src="assets\icons\collection.svg" alt="Icône représentant une collection">
+                <h2>+25 000 jeux</h2>
+                <p>Toutes vos licences préférées disponibles.</p>
+            </article>
+            <article class="feature-card">
+                <img src="assets\icons\gift.svg" alt="Icône représentant un cadeau">
+                <h2>1 jeux gratuit par mois</h2>
+                <p>Reçois 1 jeu par mois grâce à votre compte pixel.</p>
+            </article>
+        </section>
+    </main>
+    <!--Pied de page-->
+    <footer>
+        <div class="footer-top">
+            <p>2025 &copy; Pixel Shop</p>
+            <nav>
+                <a href="#">Mentions Légales</a>
+                <a href="#">Politique de confidentialité</a>
+            </nav>
+        </div>
+        <div class="footer-brand">
+            <img src="assets\icons\pixelshop_logo.svg" alt="logo de Pixel Shop" width="50px">
+            <span>Pixel Shop</span>
+            <ul class="social-links">
+                <li><a href="#"><img src="assets\socials\facebook.svg" class="social"></a></li>
+                <li><a href="#"><img src="assets\socials\instagram.svg" class="social"></a></li>
+                <li><a href="#"><img src="assets\socials\twitch.svg" class="social"></a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
